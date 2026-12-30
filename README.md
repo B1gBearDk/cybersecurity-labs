@@ -7,7 +7,3 @@ Small, self-contained scripts and services from my BSc Cyber Security coursework
 - **[raw-socket-webserver](./raw-socket-webserver)** — a minimal HTTP/1.1 server built directly on Python sockets (no framework), with custom Apache-style access logging.
 - **[cpu-monitor](./cpu-monitor)** — a lightweight Linux monitoring daemon that logs CPU utilization on a fixed interval, structured for downstream log correlation.
 - **[windows-service-auto-restarter](./windows-service-auto-restarter)** — a PowerShell watchdog, packaged as a real persistent Windows Service (via WinSW), that detects and auto-restarts stopped services.
-
-## About me
-
-3rd-semester BSc Cyber Security student at Erhvervsakademi København (EK/KEA), Working on Blue Team Level 1 (BTL1). Intern at Novo Nordisk (incident handling, access management, device provisioning). Interested in SOC/security operations, network security, and GRC/compliance roles.
